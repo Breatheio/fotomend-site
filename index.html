@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<!--
+  Fotomend — landing page for the Play Store legal links.
+  TEMPLATE, NOT LEGAL ADVICE. The pages linked from here are templates and have
+  not been reviewed by a lawyer. Brand tokens follow "Fotomend Handoff.md" §1.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fotomend — AI Photo Enhancer</title>
+<meta name="description" content="Fotomend restores old and damaged photos with AI. Privacy policy, terms, and data deletion.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0D0F14; --surface:#171B23; --primary:#F6A64B;
+    --text:#F5F2EC; --text2:#9BA1AC; --line:#252b36;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--text2);
+    font-family:'Manrope',system-ui,-apple-system,sans-serif;
+    font-size:16px; line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    display:flex; flex-direction:column; min-height:100vh;
+  }
+  /* soft amber bloom behind the icon — the one focal point per §1 */
+  .glow{
+    position:fixed; top:-220px; left:50%; transform:translateX(-50%);
+    width:620px; height:620px; pointer-events:none; z-index:0;
+    background:radial-gradient(circle,rgba(246,166,75,.14) 0%,rgba(246,166,75,0) 68%);
+  }
+  .wrap{
+    position:relative; z-index:1;
+    max-width:68ch; width:100%; margin:0 auto; flex:1;
+    padding:72px 22px 40px; text-align:center;
+  }
+  .icon{
+    width:104px; height:104px; border-radius:24px; display:block; margin:0 auto 26px;
+    border:1px solid var(--line); box-shadow:0 18px 44px rgba(0,0,0,.55);
+  }
+  h1{
+    font-family:'Bricolage Grotesque','Manrope',sans-serif; font-weight:700;
+    color:var(--text); letter-spacing:-0.03em; line-height:1.05;
+    font-size:clamp(34px,9vw,52px); margin:0 0 6px;
+  }
+  .tag{
+    font-size:13px; font-weight:700; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--primary); margin:0 0 20px;
+  }
+  .lede{
+    font-size:17.5px; line-height:1.6; color:var(--text2);
+    max-width:46ch; margin:0 auto 42px;
+  }
+  .links{
+    display:grid; gap:12px; text-align:left; max-width:52ch;
+    margin:0 auto 40px; padding:0; list-style:none;
+  }
+  .links a{
+    display:flex; align-items:center; gap:16px;
+    background:var(--surface); border:1px solid var(--line); border-radius:14px;
+    padding:17px 20px; text-decoration:none; color:var(--text);
+    transition:border-color .15s ease, transform .15s ease;
+  }
+  .links a:hover{border-color:rgba(246,166,75,.5); transform:translateY(-1px)}
+  .links .t{font-weight:700; font-size:16px; display:block}
+  .links .d{font-size:13.5px; color:var(--text2); display:block; line-height:1.45}
+  .links .arw{margin-left:auto; color:var(--primary); font-weight:700; font-size:19px}
+  .meta{
+    font-size:14px; color:var(--text2); border-top:1px solid var(--line);
+    padding-top:26px; max-width:52ch; margin:0 auto;
+  }
+  .meta code{
+    background:var(--surface); border:1px solid var(--line); border-radius:6px;
+    padding:2px 7px; font-size:13px; color:var(--text);
+  }
+  .updated{
+    display:inline-block; font-size:12.5px; font-weight:700; letter-spacing:.06em;
+    text-transform:uppercase; color:var(--primary);
+    background:rgba(246,166,75,.1); border:1px solid rgba(246,166,75,.25);
+    border-radius:999px; padding:5px 13px; margin-top:18px;
+  }
+  a{color:var(--primary)}
+  footer{
+    position:relative; z-index:1;
+    font-size:13px; color:#6f7681; text-align:center; padding:0 22px 40px;
+  }
+  @media (max-width:420px){
+    .wrap{padding-top:52px}
+    .links a{padding:15px 17px; gap:13px}
+  }
+</style>
+</head>
+<body>
+
+<div class="glow"></div>
+
+<div class="wrap">
+
+  <img class="icon" src="icon.png" alt="Fotomend app icon" width="104" height="104">
+
+  <h1>Fotomend</h1>
+  <p class="tag">AI Photo Enhancer</p>
+
+  <p class="lede">Bring old, blurry, and damaged photos back to life. Pick a
+  photo, let the AI restore it — your originals never stay on our servers.</p>
+
+  <ul class="links">
+    <li><a href="privacy.html">
+      <span>
+        <span class="t">Privacy Policy</span>
+        <span class="d">What we collect, where your photos go, and the 24-hour deletion rule</span>
+      </span>
+      <span class="arw" aria-hidden="true">&rarr;</span>
+    </a></li>
+    <li><a href="terms.html">
+      <span>
+        <span class="t">Terms of Service</span>
+        <span class="d">Acceptable use, subscriptions, and the limits of AI restoration</span>
+      </span>
+      <span class="arw" aria-hidden="true">&rarr;</span>
+    </a></li>
+    <li><a href="delete-data.html">
+      <span>
+        <span class="t">Delete My Data</span>
+        <span class="d">How to remove your data — and why there's so little of it</span>
+      </span>
+      <span class="arw" aria-hidden="true">&rarr;</span>
+    </a></li>
+  </ul>
+
+  <div class="meta">
+    <p>Android app · <code>com.fotomend.app</code><br>
+    Contact: <a href="mailto:breathioapp@gmail.com">breathioapp@gmail.com</a></p>
+    <div class="updated">Last updated: 21 July 2026</div>
+  </div>
+
+</div>
+
+<footer>&copy; 2026 Fotomend</footer>
+
+</body>
+</html>

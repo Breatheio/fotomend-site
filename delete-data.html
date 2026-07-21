@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<!--
+  Fotomend — Data Deletion
+  TEMPLATE, NOT LEGAL ADVICE. This is the URL to paste into the Play Console's
+  "Data deletion" field (Data safety section). Google requires that this page be
+  reachable WITHOUT logging in and that it state plainly how a user deletes
+  their data. Not reviewed by a lawyer — have counsel check it, and keep it in
+  sync with the retention behaviour actually implemented in the backend.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete My Data — Fotomend</title>
+<meta name="description" content="How to delete your data from Fotomend.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0D0F14; --surface:#171B23; --primary:#F6A64B;
+    --text:#F5F2EC; --text2:#9BA1AC; --line:#252b36;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--text2);
+    font-family:'Manrope',system-ui,-apple-system,sans-serif;
+    font-size:16px; line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:68ch; margin:0 auto; padding:40px 22px 88px}
+  a{color:var(--primary)}
+  a:hover{text-decoration:none}
+  .back{
+    display:inline-block; font-size:14px; font-weight:700; color:var(--text2);
+    text-decoration:none; margin-bottom:32px;
+  }
+  .back:hover{color:var(--primary)}
+  h1,h2,h3{
+    font-family:'Bricolage Grotesque','Manrope',sans-serif; font-weight:600;
+    color:var(--text); letter-spacing:-0.02em; line-height:1.15;
+  }
+  h1{font-size:clamp(30px,7vw,40px); margin:0 0 10px}
+  h2{font-size:clamp(21px,4.6vw,25px); margin:44px 0 12px}
+  h3{font-size:18px; margin:28px 0 8px; letter-spacing:-0.01em}
+  p,li{margin:0 0 14px}
+  strong{color:var(--text); font-weight:700}
+  ul{padding-left:20px; margin:0 0 16px}
+  li{padding-left:2px}
+  li::marker{color:var(--primary)}
+  ol{padding-left:22px; margin:0 0 16px; counter-reset:step}
+  ol li{padding-left:4px}
+  ol li::marker{color:var(--primary); font-weight:700}
+  .updated{
+    display:inline-block; font-size:13px; font-weight:700; letter-spacing:.06em;
+    text-transform:uppercase; color:var(--primary);
+    background:rgba(246,166,75,.1); border:1px solid rgba(246,166,75,.25);
+    border-radius:999px; padding:5px 13px; margin-bottom:28px;
+  }
+  .lede{font-size:17.5px; line-height:1.6; color:var(--text); margin-bottom:8px}
+  .card{
+    background:var(--surface); border:1px solid var(--line); border-radius:14px;
+    padding:18px 20px; margin:22px 0;
+  }
+  .card p:last-child,.card ul:last-child,.card li:last-child,.card ol:last-child{margin-bottom:0}
+  .card h3{margin-top:0}
+  .mail{
+    display:inline-block; background:var(--primary); color:#0D0F14;
+    font-weight:700; font-size:16px; text-decoration:none;
+    padding:13px 24px; border-radius:12px; margin:6px 0 4px;
+  }
+  .mail:hover{opacity:.88}
+  .tablewrap{overflow-x:auto; margin:18px 0 22px; -webkit-overflow-scrolling:touch}
+  table{border-collapse:collapse; width:100%; min-width:440px; font-size:14.5px}
+  th,td{text-align:left; padding:11px 13px; border-bottom:1px solid var(--line); vertical-align:top}
+  th{
+    color:var(--text); font-weight:700; font-size:12px; letter-spacing:.07em;
+    text-transform:uppercase; border-bottom-color:#333a48;
+  }
+  td:first-child{color:var(--text); font-weight:500}
+  tr:last-child td{border-bottom:none}
+  hr{border:none; border-top:1px solid var(--line); margin:44px 0}
+  footer{font-size:14px; color:#6f7681}
+  footer a{color:#6f7681}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<a class="back" href="index.html">&larr; Fotomend</a>
+
+<h1>Delete My Data</h1>
+<div class="updated">Last updated: 21 July 2026</div>
+
+<p class="lede">How to remove your data from Fotomend: AI Photo Enhancer
+(<code>com.fotomend.app</code>). Short answer — there's almost nothing to
+delete, because we don't keep much in the first place.</p>
+
+<div class="card">
+<h3>There are no accounts</h3>
+<p>Fotomend has <strong>no sign-up, no login, and no user profiles</strong>. We
+never collect your name, email address, phone number, or location, so there is
+no account to close and no profile to erase. The only thing that ever reaches
+our servers is the photo you choose to enhance — and that deletes itself.</p>
+</div>
+
+<h2>What happens automatically</h2>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>What</th><th>Where it lives</th><th>How it's deleted</th></tr>
+</thead>
+<tbody>
+<tr>
+  <td>Photos you upload</td>
+  <td>Our servers, temporarily</td>
+  <td><strong>Automatically within 24 hours</strong> — no action needed</td>
+</tr>
+<tr>
+  <td>Temporary processing files</td>
+  <td>Our servers, temporarily</td>
+  <td>Deleted with the source, within 24 hours</td>
+</tr>
+<tr>
+  <td>Restored images</td>
+  <td><strong>Your device only</strong></td>
+  <td>You delete them — see below</td>
+</tr>
+<tr>
+  <td>Analytics &amp; crash data</td>
+  <td>Firebase (Google)</td>
+  <td>Reset your advertising ID, or email us</td>
+</tr>
+<tr>
+  <td>Subscription records</td>
+  <td>Google Play / RevenueCat</td>
+  <td>Managed by Google; email us for our copy</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h2>Deleting the images on your device</h2>
+
+<p>Restored photos are saved <strong>locally on your phone</strong> — we don't
+hold a copy. To remove them:</p>
+
+<ol>
+<li><strong>Uninstall the app</strong> — long-press the Fotomend icon →
+<strong>Uninstall</strong>. This removes the app's local storage, or</li>
+<li><strong>Clear its storage</strong> — <strong>Settings → Apps → Fotomend →
+Storage → Clear storage</strong>. This wipes the app's saved data while keeping
+the app installed.</li>
+</ol>
+
+<p>If you saved a restored photo into your gallery or shared it elsewhere, that
+copy is yours to manage — delete it from your gallery app like any other photo.</p>
+
+<h2>Resetting your advertising ID</h2>
+
+<p>Ads and analytics are tied to your device's advertising ID, not to you. To
+break that link: <strong>Settings → Privacy → Ads → Delete advertising ID</strong>
+(wording varies slightly by Android version and manufacturer).</p>
+
+<h2>Requesting deletion of anything else</h2>
+
+<p>If you want us to delete anything not covered above — or you'd just like
+written confirmation that nothing of yours remains — email us:</p>
+
+<p><a class="mail" href="mailto:breathioapp@gmail.com?subject=Data%20deletion%20request%20%E2%80%94%20Fotomend">breathioapp@gmail.com</a></p>
+
+<p>Because we hold no identifying information, please include whatever helps us
+locate the data:</p>
+
+<ul>
+<li>The subject line <strong>"Data deletion request"</strong></li>
+<li>Your <strong>device advertising ID</strong>, if the request concerns ads or
+analytics</li>
+<li>Your <strong>Google Play order ID</strong>, if it concerns a subscription</li>
+<li>The <strong>approximate date and time</strong> you used the app, if it
+concerns a specific photo</li>
+</ul>
+
+<div class="card">
+<p><strong>We respond to every deletion request within 30 days.</strong> In most
+cases we'll simply be confirming that the data you're asking about has already
+been deleted automatically.</p>
+</div>
+
+<h2>What we may have to keep</h2>
+
+<p>We may retain a minimal amount of data where the law requires it — for
+example, transaction records needed for tax and accounting. This never includes
+your photos. Anonymous, aggregated statistics that cannot be linked back to you
+or your device may also be retained.</p>
+
+<h2>Cancelling a subscription</h2>
+
+<p>Deleting data does <strong>not</strong> cancel a subscription, and neither
+does uninstalling the app. Cancel in the
+<strong>Google Play Store → Menu → Subscriptions → Fotomend → Cancel</strong>.
+See the <a href="terms.html">Terms of Service</a> for the full billing terms.</p>
+
+<h2>Contact</h2>
+
+<p><strong>Fotomend</strong><br>
+Email: <a href="mailto:breathioapp@gmail.com">breathioapp@gmail.com</a><br>
+Response time: within 30 days<br>
+Full details: <a href="privacy.html">Privacy Policy</a></p>
+
+<hr>
+<footer>
+<p><a href="index.html">Home</a> &nbsp;·&nbsp; <a href="privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html">Terms of Service</a></p>
+</footer>
+
+</div>
+</body>
+</html>
